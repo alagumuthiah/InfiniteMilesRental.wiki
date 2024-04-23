@@ -5,10 +5,10 @@
 - Logged out users are directed to the splash page.
 
 ## 2. Search Car
-- Logged in users can check the availability of the cars for the specific date and time.
-- Logged in users can use various filters like category, supplier to find car base don their needs.
-- Logged in users can cancel their booking.
-- Logged in users can view their current bookings (both active and cancelled).
+- Users can check the availability of the cars for the specific date and time.
+- Users can apply various filters like category, supplier to find car based on their needs.
+- Users can cancel their booking.
+- Users can view their current bookings (both active and cancelled).
 
 ## 3. Payment Gateway
 - Logged in users can pay for their booking using the payment gateway.
